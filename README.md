@@ -1,10 +1,7 @@
-# Hi there, I'm Deborah Anyachukwu! 👋
-
-[![Twitter Follow](https://img.shields.io/twitter/follow/Zubbee_?style=social)](https://twitter.com/Zubbee_)
-
-## 👩‍💻 My Work So Far
 
 I'm a new developer, actively building and learning in backend engineering. I was recently placed as an HNG intern working on diverse projects and expanding my skill set through hands-on experience. Learn more about my work during the internship [here](https://zubbee.vercel.app).
+
+I'm currently working on building projects in Go while actively contributing to open source projects.
 
 <!-- <div align="center">
   <a href="https://commit-history.com/zub-bee">
@@ -15,23 +12,4 @@ I'm a new developer, actively building and learning in backend engineering. I wa
   </a>
 </div> -->
 
-## 🛠️ Tech Stack & Tools
-
-```javascript
-const skills = {
-  languages: ["JavaScript", "Python", "HTML/CSS"],
-  frameworks: ["Node.js", "Express", "NestJS"],
-  tools: ["Git", "VS Code", "Terminal"],
-  experience: ["Web Development", "API Development", "Problem Solving"]
-};
-```
-
-<div align="center">
-  
-  **"Code is like humor. When you have to explain it, it's bad."** – Cory House
-  
-</div>
-
----
-
-*Thanks for stopping by! Feel free to explore my repositories and don't hesitate to reach out if you'd like to collaborate!* ✨
+[![Stats](https://github-stats-extended.vercel.app/api/top-langs/?username=zub-bee&hide_title=false&card_width=400&hide_border=true&title_color=fff&text_color=fff&bg_color=0d1117&icon_color=79ff97&hide=html,css&hide_border=true&card_width=400&langs_count=3&layout=compact&count_private=true)](https://github.com/stats-organization/github-stats-extended)
