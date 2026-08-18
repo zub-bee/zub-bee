@@ -12,4 +12,4 @@ I'm currently working on building projects in Go while actively contributing to 
   </a>
 </div> -->
 
-[![Stats](https://github-stats-extended.vercel.app/api/top-langs/?username=zub-bee&hide_title=false&card_width=400&hide_border=true&title_color=fff&text_color=fff&bg_color=0d1117&icon_color=79ff97&hide=html,css&hide_border=true&card_width=400&langs_count=3&layout=compact&count_private=true)](https://github.com/stats-organization/github-stats-extended)
+[![Stats](https://github-stats-extended.vercel.app/api/top-langs/?username=zub-bee&hide_title=false&card_width=400&hide_border=true&title_color=fff&text_color=fff&bg_color=0d1117&icon_color=79ff97&hide=html,css&hide_border=true&card_width=400&langs_count=4&layout=compact&count_private=true)](https://github.com/stats-organization/github-stats-extended)
